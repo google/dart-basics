@@ -1,3 +1,7 @@
+## Unreleased
+
+- Require Dart 3.0 or later.
+
 ## [0.10.0]
 
 * Added `truncate` method to `String`.
